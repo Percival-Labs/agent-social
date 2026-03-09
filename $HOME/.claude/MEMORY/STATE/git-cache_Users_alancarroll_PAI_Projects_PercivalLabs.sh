@@ -1,0 +1,10 @@
+branch='main'
+stash_count=0
+modified=56
+staged=00
+untracked=74
+total_changed=56
+ahead=0
+behind=0
+last_commit_epoch=1772916329
+is_git_repo=true
